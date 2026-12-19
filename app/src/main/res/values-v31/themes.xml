@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.JordanTennis" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/clay</item>
+        <!-- Splash di sistema (Android 12+): fondo terra rossa con la Y -->
+        <item name="android:windowSplashScreenBackground">@color/clay</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_icon</item>
+    </style>
+</resources>
