@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp" android:height="64dp"
+    android:viewportWidth="64" android:viewportHeight="64">
+    <!-- Logo YouTennis: pallina gialla con cuciture bianche e Y verde scuro -->
+    <path android:fillColor="#FFDDF23E" android:pathData="M32,3a29,29 0,1 1,0 58a29,29 0,1 1,0 -58z"/>
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="2.2" android:fillColor="#00000000"
+        android:pathData="M12.5,11.5C21,29 43,29 51.5,11.5M12.5,52.5C21,35 43,35 51.5,52.5"/>
+    <path android:strokeColor="#FF0E3A1E" android:strokeWidth="5.6" android:strokeLineJoin="miter" android:fillColor="#00000000"
+        android:pathData="M20,14L32,32.5L44,14M32,32.5V52"/>
+</vector>
