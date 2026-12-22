@@ -112,8 +112,8 @@ class TennisViewModel(private val app: Application) : ViewModel() {
         pathDates = PathCatalog.skills.mapNotNull { path.acquiredOn(it.id) }
         pathDateById = PathCatalog.skills.mapNotNull { s -> path.acquiredOn(s.id)?.let { s.id to it } }.toMap()
     }
-    fun setPathStart(d: java.time.LocalDate?) { path.startDate = d; pathStart = d }
-    fun setCoachLevel(l: Int) { path.coachLevel = l; coachLevel = l }
+    fun updatePathStart(d: java.time.LocalDate?) { path.startDate = d; pathStart = d }
+    fun updateCoachLevel(l: Int) { path.coachLevel = l; coachLevel = l }
 
     // ---------- Notifiche e preferiti ----------
     val notif = NotificationSettings(app)
