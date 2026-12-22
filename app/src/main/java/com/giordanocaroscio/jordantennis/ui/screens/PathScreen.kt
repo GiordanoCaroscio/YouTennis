@@ -162,8 +162,8 @@ fun PathScreen(vm: TennisViewModel, contentPadding: PaddingValues, onBack: () ->
                     Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(top = 6.dp),
                     horizontalArrangement = Arrangement.spacedBy(6.dp),
                 ) {
-                    ChoicePill("Auto", vm.coachLevel == 0) { vm.setCoachLevel(0) }
-                    (1..5).forEach { n -> ChoicePill("$n", vm.coachLevel == n) { vm.setCoachLevel(n) } }
+                    ChoicePill("Auto", vm.coachLevel == 0) { vm.updateCoachLevel(0) }
+                    (1..5).forEach { n -> ChoicePill("$n", vm.coachLevel == n) { vm.updateCoachLevel(n) } }
                 }
             }
         }
