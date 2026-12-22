@@ -1,7 +1,0 @@
-<resources>
-    <style name="Theme.JordanTennis" parent="android:Theme.Material.Light.NoActionBar">
-        <item name="android:windowBackground">@color/clay</item>
-    </style>
-    <color name="clay_bg">#FF1F7A3A</color>
-    <color name="clay">#FF1F7A3A</color>
-</resources>
